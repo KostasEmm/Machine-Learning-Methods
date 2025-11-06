@@ -1,0 +1,1 @@
+fviz_nbclust(data_transformed, kmeans, method = 'gap_stat')
